@@ -1,4 +1,4 @@
-# Chat Application
+# Talk Zone
 
 ## Table of Contents
 
