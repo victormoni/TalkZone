@@ -29,7 +29,7 @@ NPM: Node.js includes NPM (Node Package Manager).
 Follow these steps to install and set up the project:
 
 ```
-git clone <repository-url>
+git clone https://github.com/victormoni/TalkZone.git
 ```
 
 ```
@@ -39,4 +39,7 @@ npm install
 ## Usage <a name = "usage"></a>
 
 Start the server: Start the server to run the application.
-- npm start
+
+```
+npm start
+```
